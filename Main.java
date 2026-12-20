@@ -20,6 +20,9 @@ public class Main {
         System.out.println("Welcome to the farm, In this game, you're a farmer with the goal to make the most money buying, growing and selling crops");
         System.out.println("You start from humble beginnings you have $20 to buy the seeds you need");
 
+        // Accepts user selection 
+            Scanner input = new Scanner(System.in);
+
         // Loops through game  
         while (gameState) {
 
@@ -36,8 +39,6 @@ public class Main {
 
             System.out.println("Enter Selection:");
 
-            // Accepts user selection 
-            Scanner input = new Scanner(System.in);
 
             int user = input.nextInt();
 
@@ -108,8 +109,6 @@ public class Main {
                     break;
 
             }
-            
-            input.close();
         }
 
 
