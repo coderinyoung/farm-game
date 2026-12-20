@@ -3,7 +3,7 @@ import java.util.Scanner;
 
 import javax.print.DocFlavor.STRING;
 
-public class Project1 {
+public class Main {
 
     public static void main(String[] args) {
 
@@ -41,8 +41,8 @@ public class Project1 {
 
             int user = input.nextInt();
 
-            //Checks if selection is alid
-            if(user < 1 || user < 6){
+            //Checks if selection is valid
+            if(user < 1 || user > 6){
                 System.out.println("Enter a value from  1 - 6");
                 continue;
             }
