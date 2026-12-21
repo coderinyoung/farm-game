@@ -27,7 +27,7 @@ public class Farm {
             plants.add(p);
         }
         else{
-            System.out.print(String.format("You don't have enough money to buy %s",p.getName()));
+            System.out.println(String.format("You don't have enough money to buy %s",p.getName()));
         }
     }
 
